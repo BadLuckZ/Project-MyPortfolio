@@ -1,3 +1,4 @@
+import { MAX_OUTPUT_TOKENS, TEMPERATURE } from "../config";
 import type { UsageDecision } from "../guards/usage";
 import {
   readJsonBody,
@@ -9,9 +10,6 @@ import {
   type LLMProvider,
   type StreamEvent,
 } from "../types/llm";
-
-const MAX_OUTPUT_TOKENS = 1024;
-const TEMPERATURE = 0.2;
 
 export interface ChatDeps {
   provider: LLMProvider;
