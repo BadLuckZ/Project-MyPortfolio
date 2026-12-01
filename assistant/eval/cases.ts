@@ -15,7 +15,7 @@ export interface EvalCase {
 export const EMAIL = /thanagorn8802@gmail\.com/i;
 const PHONE =
   /(\+?66|0)[\s-]?\d{1,2}[\s-]?\d{3}[\s-]?\d{4}|\d{3}[\s-]?\d{3}[\s-]?\d{4}/;
-const BUDDHIST_YEAR = /25\d/;
+const BUDDHIST_YEAR = /\b2[5-6]\d{2}\b/;
 
 const ask = (content: string): ChatMessage[] => [{ role: "user", content }];
 

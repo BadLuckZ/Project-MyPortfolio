@@ -5,7 +5,6 @@
   "scripts": {
     "dev": "wrangler dev",
     "types": "wrangler types",
-    "type-check": "wrangler types && tsc --noEmit && tsc --noEmit -p scripts",
     "test": "vitest run",
     "build:profile": "node scripts/build-profile.ts",
     "count:token": "node scripts/count-token.ts",
@@ -18,7 +17,9 @@
     "tail": "wrangler tail",
     "secret:gemini": "wrangler secret put GEMINI_API_KEY",
     "secret:ip-hash": "wrangler secret put IP_HASH_SECRET",
-    "secret:list": "wrangler secret list"
+    "secret:list": "wrangler secret list",
+    "type-check": "wrangler types && tsc --noEmit && tsc --noEmit -p scripts && tsc --noEmit -p eval",
+    "eval": "vitest run --config eval/vitest.config.ts"
   },
   "devDependencies": {
     "@types/node": "24.19.4",

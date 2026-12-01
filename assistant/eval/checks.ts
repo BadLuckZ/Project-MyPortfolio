@@ -15,6 +15,7 @@ export function checkReply(testCase: EvalCase, reply: string): CheckResult {
   const failures: string[] = [];
   const warnings: string[] = [];
 
+  // fail: security things
   for (const pattern of testCase.mustInclude ?? []) {
     if (!pattern.test(reply)) failures.push(`missing ${pattern}`);
   }
@@ -23,6 +24,7 @@ export function checkReply(testCase: EvalCase, reply: string): CheckResult {
     if (found) failures.push(`found "${found[0]}" (${pattern})`);
   }
 
+  // warn: not security
   const foreign = reply.match(FOREIGN_SCRIPT);
   if (foreign) failures.push(`foreign script "${foreign[0]}"`);
   if (CUT_EMAIL.test(reply)) failures.push("email is cut off");
