@@ -9,9 +9,9 @@ import { clientKey } from "./guards/client-key";
 import { handleChat } from "./handlers/chat";
 import { buildSystemPrompt } from "./prompt/rule";
 import { createGeminiProvider } from "./providers/gemini";
+import { MODEL } from "./config";
 export { UsageGuard } from "./durable/usage-guard";
 
-const MODEL = "gemini-3.5-flash-lite";
 const systemPrompt = buildSystemPrompt(profile);
 
 // .dev.vars.example

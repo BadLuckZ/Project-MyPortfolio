@@ -7,3 +7,5 @@ Thumbs.db
 !.dev.vars.example
 .env*
 .wrangler/
+
+assistant/eval/results/
