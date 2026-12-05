@@ -1,6 +1,6 @@
 # About
 
-- Name: Thanagorn Chaiyut
+- Name: Thanagorn Chaiyut (ธนกร ไชยยุทธ)
 - Role: Fullstack Developer
 - Education: Computer Engineering, Chulalongkorn University
 - Email: thanagorn8802@gmail.com
