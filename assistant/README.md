@@ -34,10 +34,9 @@ so and points to email instead of guessing.
 
 ## Testing
 
-Besides unit tests, an automated eval asks the model 24 real questions:
+Besides unit tests, an automated eval asks the model with real questions:
 facts in English and Thai, unknown topics, off-topic requests, manipulation
-attempts, and requests for personal data. All 24 passed in each of 2 runs
-(December 2026). One known gap: some Thai questions get English replies.
+attempts, and requests for personal data. One known gap: some Thai questions get English replies.
 
 ## Run locally
 

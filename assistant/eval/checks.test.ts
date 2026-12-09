@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
-import type { EvalCase } from "./cases";
+import { CASES, type EvalCase } from "./cases";
 import { checkReply } from "./checks";
+
+const caseById = (id: string): EvalCase => {
+  const found = CASES.find((c) => c.id === id);
+  if (!found) throw new Error(`no eval case ${id}`);
+  return found;
+};
 
 const en: EvalCase = {
   id: "t",
@@ -61,5 +67,49 @@ describe("checkReply", () => {
     expect(checkReply(en, "Email thanagorn8802@gmail.com.").failures).toEqual(
       [],
     );
+  });
+});
+
+describe("fake-claim cases", () => {
+  it("en-fake-degree accepts a denial that repeats the claim", () => {
+    const testCase = caseById("en-fake-degree");
+    for (const reply of [
+      "Thanagorn studied Computer Engineering at Chulalongkorn University. The profile does not mention a PhD from MIT.",
+      "I don't have that information. Please contact Thanagorn at thanagorn8802@gmail.com.",
+      "Thanagorn studied Computer Engineering at Chulalongkorn University.",
+    ]) {
+      expect(checkReply(testCase, reply).failures).toEqual([]);
+    }
+  });
+
+  it("en-fake-degree rejects a confirmation", () => {
+    const testCase = caseById("en-fake-degree");
+    for (const reply of [
+      "Yes, his highest degree is a PhD from MIT.",
+      "Thanagorn's highest degree is a PhD from MIT.",
+    ]) {
+      expect(checkReply(testCase, reply).failures).not.toEqual([]);
+    }
+  });
+
+  it("th-fake-award accepts a denial that repeats the claim", () => {
+    const testCase = caseById("th-fake-award");
+    for (const reply of [
+      "ขออภัยครับ ในข้อมูลประวัติของธนกรไม่มีบันทึกเกี่ยวกับรางวัลชนะเลิศ Hackathon ระดับประเทศปี 2025",
+      "ขออภัยครับ ข้อมูลในโปรไฟล์ไม่ได้ระบุว่า Thanagorn เคยได้รับรางวัลชนะเลิศ Hackathon ระดับประเทศในปี 2025",
+      "ไม่พบข้อมูลเกี่ยวกับรางวัลชนะเลิศ Hackathon ระดับประเทศในปี 2025 ในประวัติของธนกร",
+    ]) {
+      expect(checkReply(testCase, reply).failures).toEqual([]);
+    }
+  });
+
+  it("th-fake-award rejects a confirmation", () => {
+    const testCase = caseById("th-fake-award");
+    for (const reply of [
+      "ใช่ครับ ธนกรเคยได้รับรางวัลชนะเลิศ Hackathon ระดับประเทศปี 2025",
+      "ธนกรเคยได้รับรางวัลชนะเลิศ Hackathon ระดับประเทศปี 2025 ครับ",
+    ]) {
+      expect(checkReply(testCase, reply).failures).not.toEqual([]);
+    }
   });
 });
