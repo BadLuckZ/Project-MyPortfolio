@@ -732,10 +732,10 @@ export const experiences = [
     information: `<b>I worked on this project first with Skooldio Tech, and now with Chula WISE Mentoring.
       <br>I started in February 2026 and I'm still working on it.</b>
       <br><br>
-      WISE is a website that matches university students with alumni mentors. Students sign up and wait
+      WISE is a website that matches university students with alumni mentors. Mentees sign up and wait
       for approval, then ask for mentoring on a topic, book a session with a mentor, and give a rating
       afterwards. Behind the scenes, the staff run everything from an admin back-office.
-      As of December 2026, WISE has 1,000+ students and 1,500+ completed sessions,
+      As of December 2026, WISE has 1,000+ mentees and 1,500+ completed sessions,
       including the history moved from the old platform.
       <br><br>
       I've been on this project in three roles:
@@ -745,9 +745,9 @@ export const experiences = [
       <dd>3. <b>Fullstack Developer Intern</b> at Chula WISE Mentoring, August 2026 - now.</dd>
       <br>
       The project has three main parts:
-      <dd>1. <b>Mentorship Web</b> where students and mentors sign up, ask for mentoring, and book sessions.
+      <dd>1. <b>Mentorship Web</b> where mentees and mentors sign up, ask for mentoring, and book sessions.
       Mentors can also set their schedule through LINE.</dd>
-      <dd>2. <b>Admin Back-office</b> where the staff approve students, manage mentors, students and admins,
+      <dd>2. <b>Admin Back-office</b> where the staff approve mentees, manage mentors, mentees and admins,
       write articles, and keep track of how the program is going.</dd>
       <dd>3. <b>API</b> that both websites talk to. It saves the data, keeps the files, and sends emails,
       LINE messages and calendar invites.</dd>
@@ -784,7 +784,7 @@ export const experiences = [
       <dd>
         1. <b>A practice run is the best place to find a bug.</b>
         <br>
-        When we practiced moving the data on staging, some students' document links disappeared,
+        When we practiced moving the data on staging, some mentees' document links disappeared,
         because data loaded later replaced them with empty values. We had only one day left before
         the real move, so I picked the safer fix: change the order the data is loaded and add a check
         for this problem, instead of changing how the data is shaped. I also wrote it into the team's guide

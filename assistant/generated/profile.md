@@ -77,15 +77,15 @@ My work during this internship covered both QA and Fullstack Development on the 
 I worked on this project first with Skooldio Tech, and now with Chula WISE Mentoring.
 I started in February 2026 and I'm still working on it.
 
-WISE is a website that matches university students with alumni mentors. Students sign up and wait for approval, then ask for mentoring on a topic, book a session with a mentor, and give a rating afterwards. Behind the scenes, the staff run everything from an admin back-office. As of December 2026, WISE has 1,000+ students and 1,500+ completed sessions, including the history moved from the old platform.
+WISE is a website that matches university students with alumni mentors. Mentees sign up and wait for approval, then ask for mentoring on a topic, book a session with a mentor, and give a rating afterwards. Behind the scenes, the staff run everything from an admin back-office. As of December 2026, WISE has 1,000+ mentees and 1,500+ completed sessions, including the history moved from the old platform.
 
 I've been on this project in three roles:
 1. Fullstack Developer Intern at Skooldio Tech (ChAMP Engineering Developer Track), February - May 2026.
 2. Fullstack Developer (Freelance) at Skooldio Tech, June - July 2026.
 3. Fullstack Developer Intern at Chula WISE Mentoring, August 2026 - now.
 The project has three main parts:
-1. Mentorship Web where students and mentors sign up, ask for mentoring, and book sessions. Mentors can also set their schedule through LINE.
-2. Admin Back-office where the staff approve students, manage mentors, students and admins, write articles, and keep track of how the program is going.
+1. Mentorship Web where mentees and mentors sign up, ask for mentoring, and book sessions. Mentors can also set their schedule through LINE.
+2. Admin Back-office where the staff approve mentees, manage mentors, mentees and admins, write articles, and keep track of how the program is going.
 3. API that both websites talk to. It saves the data, keeps the files, and sends emails, LINE messages and calendar invites.
 WISE used to run on an older system, so all the old data had to move into the new one. That was about 1.8k user accounts and around 4 GB of documents. We practiced the whole move on a local copy first, then on staging, before doing it for real.
 
@@ -95,7 +95,7 @@ Tech stack: TypeScript, React, Vite, Tailwind, NestJS, Firestore and Google Clou
 There are 3 things I learned from this project.
 
 1. A practice run is the best place to find a bug.
-When we practiced moving the data on staging, some students' document links disappeared, because data loaded later replaced them with empty values. We had only one day left before the real move, so I picked the safer fix: change the order the data is loaded and add a check for this problem, instead of changing how the data is shaped. I also wrote it into the team's guide so nobody falls into the same trap. The next practice run worked, and the real move went smoothly.
+When we practiced moving the data on staging, some mentees' document links disappeared, because data loaded later replaced them with empty values. We had only one day left before the real move, so I picked the safer fix: change the order the data is loaded and add a check for this problem, instead of changing how the data is shaped. I also wrote it into the team's guide so nobody falls into the same trap. The next practice run worked, and the real move went smoothly.
 
 2. No errors doesn't mean that nothing is missing.
 Some old records were left out on purpose, like test accounts and deleted profiles, so the numbers before and after never matched. I wrote a check that counts the old data the same way the move does, then marks each part as matched, missing for a known reason, or missing with no reason. If anything is missing with no reason, the move stops. That check became our final yes-or-no before going live.
