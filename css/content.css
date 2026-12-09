@@ -146,7 +146,6 @@
 /* Image Slider */
 #image {
   position: relative;
-  justify-self: center;
   z-index: 1;
   overflow: hidden;
 }
