@@ -726,6 +726,132 @@ export const experiences = [
     `,
     github: "",
   },
+  {
+    id: "wise-mentoring-system",
+    title: "Wise Mentoring System",
+    subtitle: "Fullstack",
+    org: "Skooldio Tech, Chula WISE Mentoring",
+    type: "Web Development",
+    start_month: 2,
+    start_year: 2026,
+    end_month: null,
+    end_year: null,
+    information: `<b>I worked on this project first with Skooldio Tech, and now with Chula WISE Mentoring.
+      <br>I started in February 2026 and I'm still working on it.</b>
+      <br><br>
+      WISE is a website that matches university students with alumni mentors. Students sign up and wait
+      for approval, then ask for mentoring on a topic, book a session with a mentor, and give a rating
+      afterwards. Behind the scenes, the staff run everything from an admin back-office.
+      As of December 2026, WISE has 1,000+ students and 1,500+ completed sessions,
+      including the history moved from the old platform.
+      <br><br>
+      I've been on this project in three roles:
+      <dd>1. <b>Fullstack Developer Intern</b> at Skooldio Tech (ChAMP Engineering Developer Track),
+      February - May 2026.</dd>
+      <dd>2. <b>Fullstack Developer (Freelance)</b> at Skooldio Tech, June - July 2026.</dd>
+      <dd>3. <b>Fullstack Developer Intern</b> at Chula WISE Mentoring, August 2026 - now.</dd>
+      <br>
+      The project has three main parts:
+      <dd>1. <b>Mentorship Web</b> where students and mentors sign up, ask for mentoring, and book sessions.
+      Mentors can also set their schedule through LINE.</dd>
+      <dd>2. <b>Admin Back-office</b> where the staff approve students, manage mentors, students and admins,
+      write articles, and keep track of how the program is going.</dd>
+      <dd>3. <b>API</b> that both websites talk to. It saves the data, keeps the files, and sends emails,
+      LINE messages and calendar invites.</dd>
+      <br>
+      WISE used to run on an older system, so all the old data had to move into the new one.
+      That was about 1.8k user accounts and around 4 GB of documents. We practiced the whole move
+      on a local copy first, then on staging, before doing it for real.
+      <br><br>
+      <b>Tech stack:</b> TypeScript, React, Vite, Tailwind, NestJS, Firestore and Google Cloud.
+    `,
+    cover_image: "assets/img/experience/chula-wise/cover.webp",
+    images: [
+      "assets/img/experience/chula-wise/content01.webp",
+      "assets/img/experience/chula-wise/content02.webp",
+      "assets/img/experience/chula-wise/content03.webp",
+      "assets/img/experience/chula-wise/content04.webp",
+      "assets/img/experience/chula-wise/content05.webp",
+      "assets/img/experience/chula-wise/content06.webp",
+      "assets/img/experience/chula-wise/content07.webp",
+      "assets/img/experience/chula-wise/content08.webp",
+      "assets/img/experience/chula-wise/content09.webp",
+      "assets/img/experience/chula-wise/content10.webp",
+      "assets/img/experience/chula-wise/content11.webp",
+    ],
+    can_preview_video: false,
+    preview_video: "",
+    can_demo: true,
+    preview_demo: "https://wisementorship.org/",
+    have_doc: false,
+    doc_type: "",
+    preview_doc: "",
+    learn: `There are 3 things I learned from this project.
+      <br><br>
+      <dd>
+        1. <b>A practice run is the best place to find a bug.</b>
+        <br>
+        When we practiced moving the data on staging, some students' document links disappeared,
+        because data loaded later replaced them with empty values. We had only one day left before
+        the real move, so I picked the safer fix: change the order the data is loaded and add a check
+        for this problem, instead of changing how the data is shaped. I also wrote it into the team's guide
+        so nobody falls into the same trap. The next practice run worked, and the real move went smoothly.
+      </dd>
+      <br>
+      <dd>
+        2. <b>No errors doesn't mean that nothing is missing.</b>
+        <br>
+        Some old records were left out on purpose, like test accounts and deleted profiles,
+        so the numbers before and after never matched. I wrote a check that counts the old data
+        the same way the move does, then marks each part as matched, missing for a known reason,
+        or missing with no reason. If anything is missing with no reason, the move stops.
+        That check became our final yes-or-no before going live.
+      </dd>
+      <br>
+      <dd>
+        3. <b>Staying on one project for a long time gave me more to take care of.</b>
+        <br>
+        I started by building admin pages as an intern. Across three roles, my work grew to security,
+        moving the old data, presenting our progress to the WISE team, and planning for 2027.
+      </dd>
+    `,
+    contribution: `<b>My main part was the Admin Back-office, where I built both the pages and the API behind them.
+      Here's what I did in each role.</b>
+      <br><br>
+      <b>As an intern at Skooldio Tech</b>
+      <dd>1. I built the <b>admin login</b> and password reset, with a "remember me" option.</dd>
+      <dd>2. I built the <b>student approval</b> pages, where admins search new applicants,
+      check their documents, and approve or reject them.</dd>
+      <dd>3. I built the <b>admin team</b> page for editing admins and turning their accounts on or off.</dd>
+      <dd>4. I built the <b>article editor</b> for writing articles, videos and podcast posts,
+      with a preview and a draft mode.</dd>
+      <br>
+      <b>As a freelancer at Skooldio Tech</b>
+      <dd>1. I built the <b>dashboard</b>, with charts and tables about mentoring requests, sessions and topics
+      that admins can download as Excel files.</dd>
+      <dd>2. I built the <b>mentor and student pages</b>, showing each person's profile, session history and stats.
+      Admins can turn accounts on or off there, and choose whether a mentor takes new requests.</dd>
+      <dd>3. I built the <b>activity log</b>, which records every step of a mentoring session, who did it and when.</dd>
+      <dd>4. I built the <b>article API</b> that shows published articles on the main website and counts views.</dd>
+      <dd>5. I fixed the <b>sign-up flow</b>: added a "how did you hear about us" step, made iPhone photos work,
+      and stopped the form from losing data when an upload fails or the user goes back.</dd>
+      <br>
+      <b>As an intern at Chula WISE Mentoring</b>
+      <dd>1. I helped <b>move the old data</b> into the new system. I added admins, articles, activity history
+      and the rest of the user data to the team's scripts, built the check that proves nothing went missing,
+      and fixed the load-order bug before the real move. The first version of the scripts, the session history,
+      the file copying and the move plan were done by my teammates.</dd>
+      <dd>2. I made the system <b>safer</b>: limits on login, password reset and email verification codes,
+      files that are checked before anyone can open them, and calendar invites that no longer show
+      other people's emails.</dd>
+      <dd>3. I added <b>timezone support</b>, so emails, LINE messages and booking times show in each person's
+      own time, plus a daily email that tells admins who is waiting for approval.</dd>
+      <dd>4. I made one shared setup for <b>sorting and paging</b> across about 10 admin tables,
+      so Thai text and dates sort correctly.</dd>
+      <dd>5. I presented our progress to the WISE team and helped plan for 2027.</dd>
+    `,
+    github: "",
+  },
 ].sort((e1, e2) => {
   if (e1.start_year !== e2.start_year) {
     return e1.start_year < e2.start_year ? 1 : -1;
