@@ -492,13 +492,13 @@ export const experiences = [
     id: "cunex-quick-attend",
     title: "CUNEX Quick Attend",
     subtitle: "Fullstack",
-    org: "CUNEX, Chulalongkorn University",
+    org: "CU NEX, Chulalongkorn University",
     type: "Web Development",
     start_month: 8,
     start_year: 2025,
     end_month: 7,
     end_year: 2026,
-    information: `<b>This project was from CUNEX, Chulalongkorn University.
+    information: `<b>This project was from CU NEX, Chulalongkorn University.
       <br>I worked on this project from August 2025 to July 2026.</b>
       <br><br>This project involves developing a <b>website integrated with CUNEX Authentication</b> -
       a centralized platform for managing and registering student activities and events
