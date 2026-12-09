@@ -165,14 +165,14 @@ The parts I contributed to this project are as follows.
 4. I implemented the authentication flow using username and 6-digit PIN, including role-based access control and post-login redirection.
 
 ## CUNEX Quick Attend
-- Organization: CUNEX, Chulalongkorn University
+- Organization: CU NEX, Chulalongkorn University
 - Role: Fullstack
 - Type: Web Development
 - Period: Aug 2025 – Jul 2026
 - Demo: https://quickattend.cunex.club
 
 ### Information
-This project was from CUNEX, Chulalongkorn University.
+This project was from CU NEX, Chulalongkorn University.
 I worked on this project from August 2025 to July 2026.
 
 This project involves developing a website integrated with CUNEX Authentication - a centralized platform for managing and registering student activities and events at Chulalongkorn University, implementing both frontend and backend features.
