@@ -439,25 +439,18 @@ export const experiences = [
     have_doc: false,
     doc_type: "",
     preview_doc: "",
-    learn: `There are 3 things I can learn by participating in this project.
+    learn: `There are 2 things I can learn by participating in this project.
       <br><br>
-      <dd>1. <b>This was my first time leading the frontend team.</b>
-      <br>This was my first time as a Frontend Developer Intern, and my task was to guide my team and 
-        share tasks. At first, I felt nervous because I wanted everything to go well, 
-        but I learned how to communicate and help my team work together.
+      <dd>1. <b>This was my first time working on a real company product.</b>
+      <br>As a Frontend Developer Intern in a senior-led team, I built features that real users would use.
+        At first, I felt nervous because I wanted everything to go well,
+        but I learned how to communicate with my team and follow how a product team works together.
       </dd>
       <br>
       <dd>2. <b>I understood the importance of building and using global components.</b>
       <br>At first, I knew global components were useful, but I didn’t realize how important they were until I had to make 
         shared components for everyone. It was sometimes hard to keep the code clean and simple for others to use.
         When my teammates used my components and said it helped them, this made me more confident in my coding and teamwork skills.
-      </dd>
-      <br>
-      <dd>3. <b>This was my first time reviewing and organizing project structure.</b>
-      <br>As a leader of frontend team, one of the jobs is checking my team's code and 
-        planning how the project should be organized. Sometimes it was hard to give feedback, 
-        but I learned how important it is to keep the code simple and clear. 
-        I feel more confident now about working in a team and leading a project.
       </dd>
       `,
     contribution: `<b>Here's my participation in this project (only about my coding part)</b>
@@ -820,7 +813,7 @@ export const experiences = [
       <br><br>
       <b>As an intern at Skooldio Tech</b>
       <dd>1. I built the <b>admin login</b> and password reset, with a "remember me" option.</dd>
-      <dd>2. I built the <b>student approval</b> pages, where admins search new applicants,
+      <dd>2. I built the <b>mentee approval</b> pages, where admins search new applicants,
       check their documents, and approve or reject them.</dd>
       <dd>3. I built the <b>admin team</b> page for editing admins and turning their accounts on or off.</dd>
       <dd>4. I built the <b>article editor</b> for writing articles, videos and podcast posts,
@@ -829,7 +822,7 @@ export const experiences = [
       <b>As a freelancer at Skooldio Tech</b>
       <dd>1. I built the <b>dashboard</b>, with charts and tables about mentoring requests, sessions and topics
       that admins can download as Excel files.</dd>
-      <dd>2. I built the <b>mentor and student pages</b>, showing each person's profile, session history and stats.
+      <dd>2. I built the <b>mentor and mentee pages</b>, showing each person's profile, session history and stats.
       Admins can turn accounts on or off there, and choose whether a mentor takes new requests.</dd>
       <dd>3. I built the <b>activity log</b>, which records every step of a mentoring session, who did it and when.</dd>
       <dd>4. I built the <b>article API</b> that shows published articles on the main website and counts views.</dd>

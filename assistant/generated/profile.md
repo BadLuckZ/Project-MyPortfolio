@@ -108,12 +108,12 @@ My main part was the Admin Back-office, where I built both the pages and the API
 
 As an intern at Skooldio Tech
 1. I built the admin login and password reset, with a "remember me" option.
-2. I built the student approval pages, where admins search new applicants, check their documents, and approve or reject them.
+2. I built the mentee approval pages, where admins search new applicants, check their documents, and approve or reject them.
 3. I built the admin team page for editing admins and turning their accounts on or off.
 4. I built the article editor for writing articles, videos and podcast posts, with a preview and a draft mode.
 As a freelancer at Skooldio Tech
 1. I built the dashboard, with charts and tables about mentoring requests, sessions and topics that admins can download as Excel files.
-2. I built the mentor and student pages, showing each person's profile, session history and stats. Admins can turn accounts on or off there, and choose whether a mentor takes new requests.
+2. I built the mentor and mentee pages, showing each person's profile, session history and stats. Admins can turn accounts on or off there, and choose whether a mentor takes new requests.
 3. I built the activity log, which records every step of a mentoring session, who did it and when.
 4. I built the article API that shows published articles on the main website and counts views.
 5. I fixed the sign-up flow: added a "how did you hear about us" step, made iPhone photos work, and stopped the form from losing data when an upload fails or the user goes back.
@@ -296,16 +296,13 @@ This website has the following main features:
 Every action shows a popup to tell users if it worked or not. With all of these features, I believe the website is easy to use and helpful.
 
 ### What I learned
-There are 3 things I can learn by participating in this project.
+There are 2 things I can learn by participating in this project.
 
-1. This was my first time leading the frontend team.
-This was my first time as a Frontend Developer Intern, and my task was to guide my team and share tasks. At first, I felt nervous because I wanted everything to go well, but I learned how to communicate and help my team work together.
+1. This was my first time working on a real company product.
+As a Frontend Developer Intern in a senior-led team, I built features that real users would use. At first, I felt nervous because I wanted everything to go well, but I learned how to communicate with my team and follow how a product team works together.
 
 2. I understood the importance of building and using global components.
 At first, I knew global components were useful, but I didn’t realize how important they were until I had to make shared components for everyone. It was sometimes hard to keep the code clean and simple for others to use. When my teammates used my components and said it helped them, this made me more confident in my coding and teamwork skills.
-
-3. This was my first time reviewing and organizing project structure.
-As a leader of frontend team, one of the jobs is checking my team's code and planning how the project should be organized. Sometimes it was hard to give feedback, but I learned how important it is to keep the code simple and clear. I feel more confident now about working in a team and leading a project.
 
 ### Contribution
 Here's my participation in this project (only about my coding part)
